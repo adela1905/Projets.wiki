@@ -1,0 +1,2 @@
+Welcome to the Projets wiki!
+This wiki is provided as a main source of documentation for my projects on vagrant. Will detailed here, most of the issues encountered on the process of development, working with vagrant.
